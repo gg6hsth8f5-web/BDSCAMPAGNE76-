@@ -1,0 +1,18 @@
+# Cache files
+__pycache__/
+
+# Project files
+data/database.db
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# vscode
+.vscode/
+.history/
